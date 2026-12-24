@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="width=device-width, initial-scale=1.0"/>
+    <title>Kuromi Pop Game</title>
+    <link rel="stylesheet" href="bp.css"></link>
+    </head>
+    <body>
+        <div id="start-screen">
+            <h1>🎈 Kuromi Pop Game 🎈</h1>
+            <button id="start-btn">Start Game</button>
+        </div> 
+        <div id="scoreboard" style="display: none">
+            Time: <span id="time">30</span>s | 
+            Score: <span id="score">0</span>
+        </div>
+        <div id="balloon-container"></div>
+        <div id="end-screen" style="display: none">
+            <h1>Game Over!</h1>
+            <p>Your Score: <span id="final-score">
+            </span></p>
+            <button onclick="location.reload">Play Again</button>
+        </div>
+          <div class="inner-cursor"></div>
+        <div class="outer-cursor"></div>
+        <script src="bp.js"></script>
+    </body>
+</html>
